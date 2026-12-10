@@ -20,7 +20,7 @@ Anledningen det är läskigt att komma ditt är att det är svårt för människ
 # Hur bra är AI på AI-forskning idag
 AI används redan idag för att hjälpa med AI-forskning. Detta började redan för några år sedan, men nu börjar det användas i större mängd.
 
-Här är en bild från Anthropic(Ett AI-företag) som visar hur mycket kod de skriver. Du behöver inte förstå kod för att märka att under 2026 så börjar det stiga ordentligt(den visar bara fram till juni så det har stigit ännu mer nu):
+Här är en bild från [[Anthropic]] som visar hur mycket kod de skriver. Du behöver inte förstå kod för att märka att under 2026 så börjar det stiga ordentligt(den visar bara fram till juni så det har stigit ännu mer nu):
 
 ![Anthropic Code Amount](../../assets/images/Anthropic_code_amount.webp)
 

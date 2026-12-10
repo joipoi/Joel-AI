@@ -28,9 +28,10 @@ När man tränar AI:n så här så vet man inte exakt hur resultatet kommer bli.
 När man är klar med det första steget så har man en AI som förstår språk och fakta om världen, men det räcker inte. Om AI:n bara gissar nästa ord så kommer den inte svara på frågor ordentligt. Den måste förstå att det finns en användare och att dess mål är att hjälpa användaren. Detta fixar man med 'post-training'.
 
 Det finns ungefär 3 olika sorters post-training:
+
 1.) Man skriver ett exempel på en fråga från en användare och ett bra svar och visar  AI:n, på detta sätt kan den förstå hur den ska bete sig. 
 
-2.) Man låter AI:n generera svar och ger betyg på hur bra svaret är. På detta sätt lär den sig vad som är bra svar och vad som är dåligt. Dessa betyg på hur bra svaret är kan antingen ges av människor eller (speciellt nu för tiden) andra AI modeller.
+2.) Man låter AI:n generera svar och ger betyg på hur bra svaret är. På detta sätt lär den sig vad som är bra svar och vad som är dåligt. Dessa betyg på hur bra svaret är kan antingen ges av människor eller (speciellt nu för tiden) andra AI-modeller.
 
 3.) Man ger den utmaningar inom olika ämnen som programmering eller matematik. AI:n försöker lösa dessa utmaningar och ändras lite beroende på om den lyckas eller inte. Detta görs hundra-tusentals gånger.
 

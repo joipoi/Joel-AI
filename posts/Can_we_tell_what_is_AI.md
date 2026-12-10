@@ -20,7 +20,7 @@ Det är speciellt viktigt att man kan veta om en bild eller video är AI generer
 
 2024 så skapade Google något som heter [SynthID](https://deepmind.google/models/synthid/). Det var deras sätt att vattenstämpla deras AI bilder, vilket gjorde att de sedan kunde veta vilka bilder var skapade av deras AI. Detta fungerade också på video och ljud.
 
-Maj 2026 så sade OpenAI att de också skulle använda samma teknik som google för att vattenstämpla deras bilder så det verkar bli den standard som många AI-företag använder. 
+Maj 2026 så sade [[OpenAI]] att de också skulle använda samma teknik som google för att vattenstämpla deras bilder så det verkar bli den standard som många AI-företag använder. 
 
 Det är viktigt att påpeka att detta fungerar bara på bilder som är genererade av dessa företag som använder SynthID. Det finns fortfarande AI företag som inte använder det så det går att komma runt det. Så Google ock OpenAI kan säga, våra modeller skapade inte denna bilden, men det är inte fullständigt bevis att det inte är AI.
 
