@@ -15,7 +15,7 @@
     <meta property="og:description" content="{{description}}">
     <meta property="og:url" content="{{url}}">
     <meta property="og:locale" content="sv_SE">
-    <meta property="article:published_time" content="{{date}}">
+    {{dateMeta}}
     <meta name="twitter:card" content="summary">
 
     <link rel="stylesheet" href="../../assets/style.css">
@@ -23,16 +23,15 @@
 </head>
 <body>
     <header>
-        <nav>
-            <a href="../../">{{siteName}}</a>
-        </nav>
+        <a class="site-name" href="../../">{{siteName}}</a>
+        {{nav}}
         <hr>
     </header>
 
     <main>
         <article>
             <h1>{{title}}</h1>
-            <p class="date"><time datetime="{{date}}">{{displayDate}}</time></p>
+            {{dateLine}}
             {{tags}}
 
             {{content}}
@@ -48,7 +47,7 @@
 
     <script>
         // Clicking a glossary word shows a short explanation instead of leaving
-        // the page. Without JavaScript the link just goes to the AI-ordbok.
+        // the page. Without JavaScript the link just goes to the glossary.
         (() => {
             const popup = document.getElementById("glossary-popup");
             let openFor = null;
@@ -61,17 +60,18 @@
             function open(link) {
                 const label = document.createElement("div");
                 label.className = "glossary-label";
-                label.textContent = "Från AI-ordboken";
+                label.textContent = `Från ordboken: ${link.dataset.glossary}`;
 
                 const title = document.createElement("strong");
                 title.textContent = link.dataset.term;
 
                 const definition = document.createElement("p");
                 definition.textContent = link.dataset.definition;
+                definition.hidden = !link.dataset.definition;
 
                 const more = document.createElement("a");
                 more.href = link.href;
-                more.textContent = "Läs mer i AI-ordboken →";
+                more.textContent = "Läs mer i ordboken →";
 
                 popup.replaceChildren(label, title, definition, more);
                 popup.hidden = false;

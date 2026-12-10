@@ -8,7 +8,7 @@ const { spawn } = require("node:child_process");
 
 const ROOT = path.join(__dirname, "..");
 const OUTPUT_DIR = path.join(ROOT, "dist");
-const WATCHED = ["posts", "templates", "assets", "src"];
+const WATCHED = ["posts", "ordbok", "templates", "assets", "src"];
 const PORT = Number(process.env.PORT) || 3000;
 
 const CONTENT_TYPES = {

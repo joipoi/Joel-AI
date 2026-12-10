@@ -27,9 +27,19 @@ Currently I am hosting this on github pages and I am using Github Actions to aut
 I am considering just using like substack, not sure about the pros and cons there.
 
 # Glossary links
-Write `[[Term]]` in a post to link a word to the glossary (`posts/AI_Ordbok.md`). Use `[[Term|text to show]]` to show a different word form, e.g. `[[Hallucination|hallucinera]]`.
+The glossaries ("ordböcker") are the files in `ordbok/`: AI terms, people and companies. They are not posts: they don't show up in the post list or RSS, and they are linked from the menu at the top of every page.
+
+Write `[[Term]]` in a post to link a word to a glossary. Use `[[Term|text to show]]` to show a different word form, e.g. `[[Hallucination|hallucinera]]`. The same syntax works for all glossaries: `[[OpenAI]]`, `[[Sam Altman]]`, `[[RSI]]`.
 - The word gets a dotted underline and a small "?". Clicking it shows the explanation in a popup with a link to the glossary.
-- Any part of a glossary heading works and case doesn't matter: `[[RSI]]`, `[[compute]]`.
-- New terms: add a `## Heading` in `AI_Ordbok.md`. The first paragraph under it becomes the popup text.
-- A term that doesn't exist (e.g. a typo) makes the build fail and lists the known terms.
-- Don't rename `AI_Ordbok.md`, the name is set in `src/build.js`.
+- Any part of a glossary heading works and case doesn't matter: `[[RSI]]`, `[[compute]]`, `[[Facebook]]` (from `## Meta (Facebook)`).
+- New terms: add a `## Heading` in one of the files. A heading can be a link, `## [OpenAI](https://...)`, the link text becomes the term. Paragraphs and bullet points under it become the popup text.
+- A term that doesn't exist (e.g. a typo) makes the build fail and lists the known terms. So does the same term in two glossaries.
+- New glossary: add a `.md` file in `ordbok/` with this frontmatter. It shows up in the menu automatically (menu order follows the filenames).
+
+```
+---
+title: AI Personer Ordbok   # required
+slug: personer             # optional, the URL becomes /posts/personer/
+nav: Personer              # optional, the name in the menu. Defaults to the title
+---
+```

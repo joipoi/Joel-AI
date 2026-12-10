@@ -147,3 +147,43 @@ h2:target {
     background: #fff3c4;
     scroll-margin-top: 20px;
 }
+
+/* Menu at the top of every page: "Om bloggen" and the glossaries. */
+.site-name {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.site-nav {
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 20px;
+    row-gap: 4px;
+    margin-top: 8px;
+    font-size: 0.95rem;
+}
+
+.site-nav .nav-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.site-nav .nav-label {
+    color: #666;
+}
+
+.site-nav [aria-current="page"] {
+    font-weight: bold;
+    text-decoration: none;
+    color: #222;
+}
+
+header h1 {
+    margin-bottom: 0;
+}
+
+/* Bullet points in a glossary entry are shown one per line in the popup. */
+.glossary-popup p {
+    white-space: pre-line;
+}

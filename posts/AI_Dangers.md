@@ -23,7 +23,7 @@ En fara som redan har kommit igång och som förväntas öka mer och mer är cyb
 
 Jag har sett flera [nyheter de senaste veckorna](https://www.anthropic.com/news/disrupting-AI-espionage?RewriteStatus=1) om cyberbrott som gjorts tillsammans med AI. Detta har precis börjat komma igång och många tror det kommer bli ännu värre snart. 
 
-AI-företagen jobbar hårt med att stoppa användare från att kunna göra detta. Anthropic till exempel har tidigare väntat med att[ släppa en AI-modell ](https://www.infoq.com/news/2026/04/anthropic-claude-mythos/)för att de tyckte den var för bra på hacking. Målet är att analysera frågorna som någon ställer en AI och märka om det används för cyberbrott och då stoppa det. Enligt vad jag har hört så är detta inte super svårt att komma förbi så faran är fortfarande där.
+AI-företagen jobbar hårt med att stoppa användare från att kunna göra detta. [[Anthropic]] till exempel har tidigare väntat med att[ släppa en AI-modell ](https://www.infoq.com/news/2026/04/anthropic-claude-mythos/)för att de tyckte den var för bra på hacking. Målet är att analysera frågorna som någon ställer en AI och märka om det används för cyberbrott och då stoppa det. Enligt vad jag har hört så är detta inte super svårt att komma förbi så faran är fortfarande där.
 
 [Jag skrev ett inlägg](https://joipoi.github.io/Joel-AI/posts/openai-huggingface-hack/) tidigare som handlar om "Hugging-face hacket" vilket är relevant här.
 ## Biologiska vapen

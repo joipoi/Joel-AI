@@ -1,6 +1,7 @@
 ---
-title: AI Ordbok
-date: 2026-11-02
+title: AI Termer Ordbok
+slug: termer
+nav: Termer
 ---
 Jag tänkte det är bra för mig att ha en ordbok med AI ord som mina läsare kanske inte känner till, så kan jag länka hit när jag använder ett av dessa ord. Jag kommer fylla på med mer ord här när jag behöver dem. Vissa ord är svåra att översätta till svenska så jag kanske använder engelska ordet.
 

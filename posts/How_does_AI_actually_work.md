@@ -13,7 +13,7 @@ Den sortens AI som vi pratar mest om nu är en specifik sort AI som kallas Large
 # Träning
 Så hur gör man en LLM(Large Language Model)? Jag ska försöka förklara på ett enkelt sätt.
 
-För att träna en AI behöver man såklart en dator. En vanlig dator använder chip som kallas CPU men när man tränar AI använder man något annat som kallas GPU. Det är ett chip som förut användes mest för att spela datorspel. Cirka 2012 kom man på att dessa chip är super bra på att träna AI så det är nu vad de flesta använder. Det finns vissa företag som inte använder GPU och har gjort helt andra sorters chip t.ex. Google, men de flesta behöver GPU. Det företag som gör bäst GPU är Nvidia, vilket gör dem till ett super viktigt och rikt företag.
+För att träna en AI behöver man såklart en dator. En vanlig dator använder chip som kallas CPU men när man tränar AI använder man något annat som kallas GPU. Det är ett chip som förut användes mest för att spela datorspel. Cirka 2012 kom man på att dessa chip är super bra på att träna AI så det är nu vad de flesta använder. Det finns vissa företag som inte använder GPU och har gjort helt andra sorters chip t.ex. Google, men de flesta behöver GPU. Det företag som gör bäst GPU är [[Nvidia]], vilket gör dem till ett super viktigt och rikt företag.
 
 ## Början (pre-training)
 Det första steget som brukar kallas 'pre-training' är till för att AI:n ska förstå språk och grundläggande fakta. 
