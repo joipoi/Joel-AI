@@ -187,3 +187,28 @@ header h1 {
 .glossary-popup p {
     white-space: pre-line;
 }
+
+/* Substack e-mail signup at the bottom of posts and the front page. */
+.subscribe {
+    margin: 48px 0 24px;
+    padding: 4px 20px 20px;
+    background: #eef5fb;
+    border-radius: 8px;
+}
+
+.subscribe h2 {
+    margin-bottom: 0;
+}
+
+.subscribe p {
+    margin-top: 4px;
+}
+
+.subscribe iframe {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+}

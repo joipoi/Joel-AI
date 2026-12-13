@@ -106,6 +106,8 @@ async function readTemplate(filename) {
 async function build() {
     const postTemplate = await readTemplate("post.html");
     const indexTemplate = await readTemplate("index.html");
+    // Substack e-mail signup, shown at the bottom of every post and the front page.
+    const subscribeHtml = await readTemplate("subscribe.html");
 
     const files = (await fs.readdir(POSTS_DIR))
         .filter(file => file.endsWith(".md"))
@@ -199,6 +201,7 @@ async function build() {
                 ? `<p class="date"><time datetime="${escapeHtml(post.date)}">${escapeHtml(post.displayDate)}</time></p>`
                 : "")
             .replace("{{tags}}", () => tagsHtml(post.tags ?? []))
+            .replace("{{subscribe}}", () => subscribeHtml)
             .replace("{{content}}", () => post.content);
 
         await writePage(path.join("posts", post.slug), html);
@@ -253,7 +256,8 @@ async function build() {
         .replaceAll("{{feedUrl}}", escapeHtml(FEED_URL))
         .replace("{{nav}}", () => navHtml("", aboutPost, ""))
         .replace("{{pinned}}", pinnedHtml)
-        .replace("{{posts}}", postListHtml || "<p>Inga inlägg än.</p>");
+        .replace("{{subscribe}}", subscribeHtml)
+        .replace("{{posts}}", () => postListHtml || "<p>Inga inlägg än.</p>");
 
     await fs.writeFile(
         path.join(OUTPUT_DIR, "index.html"),

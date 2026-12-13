@@ -21,6 +21,7 @@ Feel free to edit this Claude.md file however you want
 # How the site works
 - `npm run build` runs `src/build.js`, which turns `posts/*.md` into HTML in `dist/` using `templates/`, copies `assets/` and writes the RSS feed `feed.xml`. `dist/` is generated and not in git.
 - `npm run dev` does the same, serves the site on http://localhost:3000/ and rebuilds on every change (`src/dev.js`).
+- The Substack e-mail signup box is `templates/subscribe.html`, inserted where `{{subscribe}}` appears in the other templates.
 - All CSS is in `assets/style.css`. Any other files in `assets/` also end up on the site.
 - Every push to `main` builds and deploys to GitHub Pages (`.github/workflows/deploy.yml`), so pushing means publishing. The address is set in `SITE_URL` in `src/build.js`.
 - Glossary links (`[[Term]]`) are explained in the README. The glossaries live in `ordbok/` (not `posts/`) and are built to `/posts/<slug>/` with the post template, without date, tags, list or RSS.
